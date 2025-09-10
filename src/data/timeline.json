@@ -1,0 +1,74 @@
+[
+  {
+    "id": "senior-developer",
+    "type": "experience",
+    "title": "Senior Frontend Developer",
+    "organization": "TechCorp Solutions",
+    "location": "Remote",
+    "startDate": "2022-03",
+    "endDate": null,
+    "current": true,
+    "description": "Lead frontend development for multiple client projects, focusing on React and TypeScript applications.",
+    "achievements": [
+      "Led a team of 4 developers on a major e-commerce redesign project",
+      "Improved application performance by 40% through optimization techniques",
+      "Implemented comprehensive testing strategies reducing bugs by 60%",
+      "Mentored junior developers and established coding standards"
+    ],
+    "technologies": ["React", "TypeScript", "Next.js", "Node.js", "AWS"]
+  },
+  {
+    "id": "fullstack-developer",
+    "type": "experience",
+    "title": "Full Stack Developer",
+    "organization": "StartupXYZ",
+    "location": "Bangalore, India",
+    "startDate": "2020-01",
+    "endDate": "2022-02",
+    "current": false,
+    "description": "Developed and maintained full-stack web applications using modern JavaScript technologies.",
+    "achievements": [
+      "Built and deployed 5+ production applications from scratch",
+      "Integrated payment systems and third-party APIs",
+      "Collaborated with design team to implement pixel-perfect UIs",
+      "Reduced server response time by 50% through backend optimizations"
+    ],
+    "technologies": ["React", "Node.js", "MongoDB", "Express.js", "Docker"]
+  },
+  {
+    "id": "frontend-developer",
+    "type": "experience",
+    "title": "Frontend Developer",
+    "organization": "WebDev Agency",
+    "location": "Delhi, India",
+    "startDate": "2019-06",
+    "endDate": "2019-12",
+    "current": false,
+    "description": "Focused on creating responsive and interactive user interfaces for various client projects.",
+    "achievements": [
+      "Delivered 10+ responsive websites with modern design patterns",
+      "Improved client satisfaction scores by implementing user feedback",
+      "Learned and implemented React.js in production projects",
+      "Collaborated with backend team to integrate RESTful APIs"
+    ],
+    "technologies": ["HTML", "CSS", "JavaScript", "React", "Bootstrap"]
+  },
+  {
+    "id": "computer-science-degree",
+    "type": "education",
+    "title": "Bachelor of Technology in Computer Science",
+    "organization": "ABC University",
+    "location": "New Delhi, India",
+    "startDate": "2015-07",
+    "endDate": "2019-05",
+    "current": false,
+    "description": "Graduated with honors, focusing on software engineering and web development.",
+    "achievements": [
+      "CGPA: 8.5/10",
+      "President of Programming Club",
+      "Winner of multiple hackathons and coding competitions",
+      "Final year project on 'Real-time Chat Application using MERN Stack'"
+    ],
+    "technologies": ["Java", "Python", "C++", "Database Systems", "Algorithms"]
+  }
+]

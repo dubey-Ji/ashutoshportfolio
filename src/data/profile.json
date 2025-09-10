@@ -1,0 +1,23 @@
+{
+  "name": "Ashutosh Dubey",
+  "title": "Software Developer",
+  "tagline": "I build clean, fast, and accessible web UIs.",
+  "bio": "Frontend-focused developer with a love for pragmatic DX and delightful UX. I specialize in React, Node.js, and modern web technologies. Passionate about creating user experiences that are both beautiful and functional.",
+  "location": "India",
+  "email": "ashutoshbkd@gmail.com",
+  "phone": "+91 9876543210",
+  "website": "https://ashutoshdubey.dev",
+  "resumeUrl": "/resume.pdf",
+  "socials": {
+    "github": "https://github.com/dubey-Ji",
+    "linkedin": "https://www.linkedin.com/in/ashutoshdubey/",
+    "twitter": "https://x.com/ashutosh",
+    "email": "mailto:ashutoshbkd@gmail.com"
+  },
+  "highlights": [
+    "5+ years of full-stack development experience",
+    "Expertise in React, Node.js, and TypeScript",
+    "Strong focus on performance and accessibility",
+    "Experience with modern deployment and CI/CD practices"
+  ]
+}

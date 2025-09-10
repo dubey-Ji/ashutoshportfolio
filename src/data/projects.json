@@ -1,0 +1,81 @@
+[
+  {
+    "id": "ecommerce-platform",
+    "title": "E-Commerce Platform",
+    "description": "A full-featured e-commerce platform built with React and Node.js. Features include product catalog, shopping cart, payment integration, and admin dashboard.",
+    "longDescription": "A comprehensive e-commerce solution with modern UI/UX, real-time inventory management, and secure payment processing. Built with scalability and performance in mind.",
+    "image": "",
+    "tech": ["React", "Node.js", "MongoDB", "Stripe", "AWS"],
+    "category": "Full Stack",
+    "featured": true,
+    "status": "completed",
+    "links": {
+      "demo": "https://ecommerce-demo.vercel.app",
+      "github": "https://github.com/dubey-Ji/ecommerce-platform"
+    },
+    "year": "2024"
+  },
+  {
+    "id": "task-management-app",
+    "title": "Task Management App",
+    "description": "A collaborative task management application with real-time updates, team collaboration features, and project tracking capabilities.",
+    "longDescription": "Built with React and Socket.io for real-time collaboration. Features drag-and-drop task boards, team chat, file attachments, and detailed analytics.",
+    "image": "",
+    "tech": ["React", "TypeScript", "Socket.io", "PostgreSQL", "Docker"],
+    "category": "Frontend",
+    "featured": true,
+    "status": "completed",
+    "links": {
+      "demo": "https://taskapp-demo.vercel.app",
+      "github": "https://github.com/dubey-Ji/task-management"
+    },
+    "year": "2023"
+  },
+  {
+    "id": "weather-dashboard",
+    "title": "Weather Dashboard",
+    "description": "A responsive weather dashboard with location-based forecasts, interactive maps, and detailed weather analytics.",
+    "longDescription": "Features real-time weather data, 7-day forecasts, weather maps, and historical data visualization. Built with modern React patterns and optimized for performance.",
+    "image": "",
+    "tech": ["React", "D3.js", "OpenWeather API", "Tailwind CSS"],
+    "category": "Frontend",
+    "featured": false,
+    "status": "completed",
+    "links": {
+      "demo": "https://weather-dashboard-demo.vercel.app",
+      "github": "https://github.com/dubey-Ji/weather-dashboard"
+    },
+    "year": "2023"
+  },
+  {
+    "id": "portfolio-cms",
+    "title": "Portfolio CMS",
+    "description": "A headless CMS built specifically for portfolio websites. Features dynamic content management, image optimization, and SEO tools.",
+    "longDescription": "A custom-built content management system with REST API, admin dashboard, and automatic image optimization. Designed for developers who want full control over their portfolio content.",
+    "image": "",
+    "tech": ["Node.js", "Express", "MongoDB", "React", "Cloudinary"],
+    "category": "Backend",
+    "featured": false,
+    "status": "in-progress",
+    "links": {
+      "github": "https://github.com/dubey-Ji/portfolio-cms"
+    },
+    "year": "2024"
+  },
+  {
+    "id": "ai-chat-bot",
+    "title": "AI Chat Assistant",
+    "description": "An intelligent chat assistant with natural language processing, context awareness, and integration capabilities.",
+    "longDescription": "Built with OpenAI API and custom NLP models. Features conversation memory, multi-language support, and custom knowledge base integration.",
+    "image": "",
+    "tech": ["Python", "FastAPI", "OpenAI", "React", "WebSocket"],
+    "category": "AI/ML",
+    "featured": true,
+    "status": "completed",
+    "links": {
+      "demo": "https://ai-chat-demo.vercel.app",
+      "github": "https://github.com/dubey-Ji/ai-chat-assistant"
+    },
+    "year": "2024"
+  }
+]

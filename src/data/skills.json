@@ -1,0 +1,127 @@
+{
+  "categories": [
+    {
+      "name": "Frontend",
+      "skills": [
+        {
+          "name": "React",
+          "level": "expert",
+          "years": 4,
+          "icon": "react"
+        },
+        {
+          "name": "TypeScript",
+          "level": "advanced",
+          "years": 3,
+          "icon": "code"
+        },
+        {
+          "name": "Next.js",
+          "level": "advanced",
+          "years": 2,
+          "icon": "triangle"
+        },
+        {
+          "name": "Tailwind CSS",
+          "level": "expert",
+          "years": 3,
+          "icon": "palette"
+        },
+        {
+          "name": "JavaScript",
+          "level": "expert",
+          "years": 5,
+          "icon": "zap"
+        },
+        {
+          "name": "HTML/CSS",
+          "level": "expert",
+          "years": 5,
+          "icon": "layout"
+        }
+      ]
+    },
+    {
+      "name": "Backend",
+      "skills": [
+        {
+          "name": "Node.js",
+          "level": "advanced",
+          "years": 4,
+          "icon": "server"
+        },
+        {
+          "name": "Express.js",
+          "level": "advanced",
+          "years": 3,
+          "icon": "globe"
+        },
+        {
+          "name": "PostgreSQL",
+          "level": "intermediate",
+          "years": 2,
+          "icon": "database"
+        },
+        {
+          "name": "MongoDB",
+          "level": "advanced",
+          "years": 3,
+          "icon": "layers"
+        },
+        {
+          "name": "REST APIs",
+          "level": "expert",
+          "years": 4,
+          "icon": "link"
+        },
+        {
+          "name": "GraphQL",
+          "level": "intermediate",
+          "years": 1,
+          "icon": "share-2"
+        }
+      ]
+    },
+    {
+      "name": "Tools & Technologies",
+      "skills": [
+        {
+          "name": "Git",
+          "level": "expert",
+          "years": 5,
+          "icon": "git-branch"
+        },
+        {
+          "name": "Docker",
+          "level": "intermediate",
+          "years": 2,
+          "icon": "package"
+        },
+        {
+          "name": "AWS",
+          "level": "intermediate",
+          "years": 2,
+          "icon": "cloud"
+        },
+        {
+          "name": "Vercel",
+          "level": "advanced",
+          "years": 3,
+          "icon": "upload-cloud"
+        },
+        {
+          "name": "Jest",
+          "level": "intermediate",
+          "years": 2,
+          "icon": "check-circle"
+        },
+        {
+          "name": "Webpack",
+          "level": "intermediate",
+          "years": 2,
+          "icon": "box"
+        }
+      ]
+    }
+  ]
+}

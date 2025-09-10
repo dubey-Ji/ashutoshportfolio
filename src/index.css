@@ -1,0 +1,229 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Portfolio Design System - Professional & Modern */
+
+@layer base {
+    :root {
+        /* Core Colors */
+        --background: 0 0% 100%;
+        --foreground: 225 25% 15%;
+
+        /* Surface Colors */
+        --card: 0 0% 100%;
+        --card-foreground: 225 25% 15%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 225 25% 15%;
+
+        /* Brand Colors - Professional Blue to Purple */
+        --primary: 225 60% 60%;
+        --primary-foreground: 0 0% 100%;
+        --primary-glow: 240 70% 75%;
+
+        /* Interactive States */
+        --secondary: 225 15% 97%;
+        --secondary-foreground: 225 25% 15%;
+        --muted: 225 15% 96%;
+        --muted-foreground: 225 10% 50%;
+        --accent: 240 60% 95%;
+        --accent-foreground: 225 60% 25%;
+
+        /* Status Colors */
+        --destructive: 0 70% 55%;
+        --destructive-foreground: 0 0% 100%;
+        --success: 145 65% 45%;
+        --warning: 35 85% 55%;
+
+        /* UI Elements */
+        --border: 225 20% 90%;
+        --input: 225 20% 94%;
+        --ring: 225 60% 60%;
+        --radius: 0.75rem;
+
+        /* Gradients */
+        --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+        --gradient-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(var(--muted)));
+        --gradient-card: linear-gradient(145deg, hsl(var(--card)), hsl(var(--accent)));
+
+        /* Shadows */
+        --shadow-elegant: 0 10px 30px -10px hsl(var(--primary) / 0.1);
+        --shadow-glow: 0 0 40px hsl(var(--primary-glow) / 0.15);
+        --shadow-card: 0 4px 20px -4px hsl(var(--foreground) / 0.1);
+
+        /* Typography */
+        --font-heading: "Inter", system-ui, sans-serif;
+        --font-body: "Inter", system-ui, sans-serif;
+        --font-mono: "JetBrains Mono", monospace;
+
+        /* Animations */
+        --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+        --sidebar-background: 0 0% 98%;
+
+        --sidebar-foreground: 240 5.3% 26.1%;
+
+        --sidebar-primary: 240 5.9% 10%;
+
+        --sidebar-primary-foreground: 0 0% 98%;
+
+        --sidebar-accent: 240 4.8% 95.9%;
+
+        --sidebar-accent-foreground: 240 5.9% 10%;
+
+        --sidebar-border: 220 13% 91%;
+
+        --sidebar-ring: 217.2 91.2% 59.8%;
+    }
+
+    .dark {
+        /* Core Colors - Dark Theme */
+        --background: 225 25% 8%;
+        --foreground: 225 15% 95%;
+
+        /* Surface Colors */
+        --card: 225 25% 10%;
+        --card-foreground: 225 15% 95%;
+        --popover: 225 25% 10%;
+        --popover-foreground: 225 15% 95%;
+
+        /* Brand Colors - Brighter in dark mode */
+        --primary: 240 70% 70%;
+        --primary-foreground: 225 25% 8%;
+        --primary-glow: 240 80% 80%;
+
+        /* Interactive States */
+        --secondary: 225 20% 15%;
+        --secondary-foreground: 225 15% 95%;
+        --muted: 225 20% 12%;
+        --muted-foreground: 225 10% 65%;
+        --accent: 240 30% 15%;
+        --accent-foreground: 240 70% 80%;
+
+        /* Status Colors */
+        --destructive: 0 70% 60%;
+        --destructive-foreground: 0 0% 100%;
+        --success: 145 60% 50%;
+        --warning: 35 80% 60%;
+
+        /* UI Elements */
+        --border: 225 20% 20%;
+        --input: 225 20% 15%;
+        --ring: 240 70% 70%;
+
+        /* Gradients - Enhanced for dark mode */
+        --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+        --gradient-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(var(--muted)));
+        --gradient-card: linear-gradient(145deg, hsl(var(--card)), hsl(var(--accent)));
+
+        /* Shadows - Adjusted for dark mode */
+        --shadow-elegant: 0 10px 30px -10px hsl(0 0% 0% / 0.3);
+        --shadow-glow: 0 0 40px hsl(var(--primary-glow) / 0.2);
+        --shadow-card: 0 4px 20px -4px hsl(0 0% 0% / 0.3);
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground font-body;
+        font-feature-settings: "liga" 1, "calt" 1;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        @apply font-heading;
+    }
+}
+
+@layer components {
+
+    /* Portfolio-specific component styles */
+    .portfolio-section {
+        @apply py-16 lg:py-24;
+    }
+
+    .portfolio-container {
+        @apply container mx-auto px-4 sm:px-6 lg:px-8;
+    }
+
+    .portfolio-gradient {
+        background: var(--gradient-primary);
+    }
+
+    .portfolio-card {
+        @apply bg-card border border-border rounded-lg shadow-sm;
+        box-shadow: var(--shadow-card);
+        transition: var(--transition-smooth);
+    }
+
+    .portfolio-card:hover {
+        @apply border-primary/20;
+        box-shadow: var(--shadow-elegant);
+        transform: translateY(-2px);
+    }
+
+    .portfolio-badge {
+        @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-medium;
+        @apply bg-secondary text-secondary-foreground;
+        transition: var(--transition-smooth);
+    }
+
+    .portfolio-badge:hover {
+        @apply bg-primary text-primary-foreground;
+        transform: scale(1.05);
+    }
+
+    .portfolio-link {
+        @apply relative;
+    }
+
+    .portfolio-link::after {
+        content: '';
+        @apply absolute bottom-0 left-0 w-full h-0.5 bg-primary origin-left;
+        transform: scaleX(0);
+        transition: var(--transition-smooth);
+    }
+
+    .portfolio-link:hover::after {
+        transform: scaleX(1);
+    }
+
+    .animate-glow {
+        animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+        from {
+            box-shadow: var(--shadow-card);
+        }
+
+        to {
+            box-shadow: var(--shadow-glow);
+        }
+    }
+
+    @keyframes fade-in-up {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .animate-fade-in-up {
+        animation: fade-in-up 0.6s ease-out;
+    }
+}
